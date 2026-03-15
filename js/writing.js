@@ -203,10 +203,21 @@ Keep the feedback encouraging, clear, and concise. Write everything in English.`
 
   function render() {
     app.innerHTML = `
-      <div class="page-header" style="background:linear-gradient(135deg,#1A1A2E,#16213E)">
-        <span class="header-icon">&#9997;&#65039;</span>
-        <h1>Writing</h1>
-        <p>Write in Spanish, get instant feedback</p>
+      <div class="page-header" style="background:linear-gradient(135deg,#0D47A1,#1565C0);padding:0;overflow:hidden;min-height:160px;position:relative">
+        <div style="position:absolute;top:-20px;right:-20px;font-size:140px;opacity:0.08;line-height:1">🪶</div>
+        <div style="position:absolute;top:12px;left:16px;font-size:11px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:rgba(255,255,255,0.6)">ESPAÑOL</div>
+        <div style="position:relative;z-index:2;padding:36px 20px 24px 20px;display:flex;align-items:flex-end;gap:16px">
+          <div style="font-size:72px;line-height:1;filter:drop-shadow(0 4px 12px rgba(0,0,0,0.3));flex-shrink:0">🪶</div>
+          <div>
+            <h1 style="font-size:32px;font-weight:800;margin:0 0 4px;color:white;text-shadow:0 2px 8px rgba(0,0,0,0.25)">Writing</h1>
+            <p style="margin:0 0 12px;color:rgba(255,255,255,0.85);font-size:14px">Escribir y mejorar</p>
+            <div style="display:flex;flex-wrap:wrap;gap:6px">
+              <span style="background:rgba(255,255,255,0.2);color:white;font-size:11px;font-weight:600;padding:4px 10px;border-radius:20px;backdrop-filter:blur(4px)">✍️ Write Spanish</span>
+              <span style="background:rgba(255,255,255,0.2);color:white;font-size:11px;font-weight:600;padding:4px 10px;border-radius:20px;backdrop-filter:blur(4px)">🤖 Gemini AI</span>
+              <span style="background:rgba(255,255,255,0.2);color:white;font-size:11px;font-weight:600;padding:4px 10px;border-radius:20px;backdrop-filter:blur(4px)">📊 Score & Feedback</span>
+            </div>
+          </div>
+        </div>
       </div>
       <div class="container page-enter">
         <div class="level-tabs">

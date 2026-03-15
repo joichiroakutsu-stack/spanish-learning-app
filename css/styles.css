@@ -158,6 +158,8 @@ html, body {
   background: linear-gradient(135deg, var(--red) 0%, #B71C1C 100%);
   padding: 52px 20px 36px;
   color: white;
+  position: relative;
+  overflow: hidden;
 }
 
 .hero-greeting { font-size: 15px; opacity: 0.8; }

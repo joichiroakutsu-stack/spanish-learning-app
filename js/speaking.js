@@ -696,10 +696,21 @@ Rules: Respond ONLY in Spanish. 1-3 sentences. Chat about: the building (el edif
   // ────────────────────────────────────────────
   function render() {
     app.innerHTML = `
-      <div class="page-header" style="background:linear-gradient(135deg,#C0392B,#922B21)">
-        <span class="header-icon">&#127908;</span>
-        <h1>Speaking</h1>
-        <p>Practice pronunciation &amp; AI conversation</p>
+      <div class="page-header" style="background:linear-gradient(135deg,#880E4F,#C62828);padding:0;overflow:hidden;min-height:160px;position:relative">
+        <div style="position:absolute;top:-20px;right:-20px;font-size:140px;opacity:0.08;line-height:1">🎸</div>
+        <div style="position:absolute;top:12px;left:16px;font-size:11px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:rgba(255,255,255,0.6)">ESPAÑOL</div>
+        <div style="position:relative;z-index:2;padding:36px 20px 24px 20px;display:flex;align-items:flex-end;gap:16px">
+          <div style="font-size:72px;line-height:1;filter:drop-shadow(0 4px 12px rgba(0,0,0,0.3));flex-shrink:0">🎸</div>
+          <div>
+            <h1 style="font-size:32px;font-weight:800;margin:0 0 4px;color:white;text-shadow:0 2px 8px rgba(0,0,0,0.25)">Speaking</h1>
+            <p style="margin:0 0 12px;color:rgba(255,255,255,0.85);font-size:14px">Hablar y pronunciar</p>
+            <div style="display:flex;flex-wrap:wrap;gap:6px">
+              <span style="background:rgba(255,255,255,0.2);color:white;font-size:11px;font-weight:600;padding:4px 10px;border-radius:20px;backdrop-filter:blur(4px)">🎤 Voice Recognition</span>
+              <span style="background:rgba(255,255,255,0.2);color:white;font-size:11px;font-weight:600;padding:4px 10px;border-radius:20px;backdrop-filter:blur(4px)">🤖 AI Chat</span>
+              <span style="background:rgba(255,255,255,0.2);color:white;font-size:11px;font-weight:600;padding:4px 10px;border-radius:20px;backdrop-filter:blur(4px)">💬 30 Scenarios</span>
+            </div>
+          </div>
+        </div>
       </div>
       <div class="container page-enter">
         <div style="display:flex;gap:0;background:#F0F0F5;border-radius:12px;padding:4px;margin-bottom:16px">

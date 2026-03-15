@@ -1,6 +1,6 @@
 // Service Worker — offline support
 
-const CACHE = 'spanishAI-v1';
+const CACHE = 'spanishAI-v4';
 
 const ASSETS = [
   '/',
